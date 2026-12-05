@@ -108,6 +108,7 @@ const translations = {
   "Advocacia e defesa jurídica": "Abogacía y defensa jurídica",
   "Academia de locução": "Academia de locución",
   "Suprimento industrial integral": "Suministro industrial integral",
+  "Rádio online · Ciudad Guayana": "Radio online · Ciudad Guayana",
   "Financiamentos, cobrança automática e contratos": "Financiamientos, cobro automático y contratos",
   "Agenda inteligente, prontuário digital e CRM": "Agenda inteligente, historial digital y CRM",
   "Orçamentos, estoque técnico e fluxo de oficina": "Presupuestos, inventario técnico y flujo de taller",
@@ -275,6 +276,12 @@ const translations = {
   "→ Criação de Sites": "→ Creación de Sitios Web",
   "→ Desenvolvimento de Aplicativos": "→ Desarrollo de Aplicaciones",
   "→ Sistemas Sob Medida": "→ Sistemas a Medida",
+  "→ Sistema para Funerária": "→ Sistema para Funerarias",
+  "→ Sistema para Clínica de Estética": "→ Sistema para Clínicas Estéticas",
+  "→ Sistema Financeiro": "→ Sistema Financiero",
+  "Conhecer o sistema financeiro →": "Conocer el sistema financiero →",
+  "Conhecer o sistema para clínicas de estética →": "Conocer el sistema para clínicas estéticas →",
+  "Conhecer o sistema para funerárias →": "Conocer el sistema para funerarias →",
 
   // Hero — números e preços
   "ROI Comprovado.": "ROI Comprobado.",
