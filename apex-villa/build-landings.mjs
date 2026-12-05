@@ -18,6 +18,8 @@ import { PAGES, PAIRS, UI } from './landings.content.mjs';
 
 const ROOT = dirname(fileURLToPath(import.meta.url));
 const BASE = 'https://apexvilla.com.br';
+// Identificação da empresa no rodapé (dados do cartão CNPJ, conferidos com o Samir em 05/12/2026).
+const LEGAL = 'Samir Daniel Villarroel Vegas · CNPJ 62.893.130/0001-58 · Goiânia, GO, Brasil';
 const shell = readFileSync(join(ROOT, 'dist', 'index.html'), 'utf8');
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;')
@@ -383,7 +385,7 @@ ${t.footerLinks.map(([h, l]) => `            <li><a href="${h}">${l}</a></li>`).
       </div>
 
       <div class="footer-bottom">
-        <span>${t.rights}</span>
+        <span><span>${t.rights}</span><br><span>${LEGAL}</span></span>
         <div class="footer-brands">
           <span>ApexVilla</span><span class="footer-brands-sep">|</span><span>Infinity.ia</span>
         </div>

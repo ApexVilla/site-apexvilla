@@ -368,7 +368,7 @@ export const UI = {
     footerDesc: 'Transformando negócios por meio de estratégia, criatividade e execução técnica com foco em resultados.',
     footerLocation: 'Goiânia, Brasil · Atendemos toda a América Latina',
     rights: '© 2026 ApexVilla. Todos os direitos reservados.',
-    footerLinks: [['/criacao-de-sites/','→ Criação de Sites'],['/desenvolvimento-de-aplicativos/','→ Desenvolvimento de Aplicativos'],['/sistemas-sob-medida/','→ Sistemas Sob Medida'],['/sistema-para-funeraria/','→ Sistema para Funerária'],['/sistema-para-clinica-de-estetica/','→ Sistema para Clínica de Estética'],['/sistema-financeiro/','→ Sistema Financeiro'],['/#services','→ Serviços'],['/#portfolio','→ Portfólio'],['/#contact','→ Contato']],
+    footerLinks: [['/criacao-de-sites/','→ Criação de Sites'],['/desenvolvimento-de-aplicativos/','→ Desenvolvimento de Aplicativos'],['/sistemas-sob-medida/','→ Sistemas Sob Medida'],['/sistema-para-funeraria/','→ Sistema para Funerária'],['/sistema-para-clinica-de-estetica/','→ Sistema para Clínica de Estética'],['/sistema-financeiro/','→ Sistema Financeiro'],['/#services','→ Serviços'],['/#portfolio','→ Portfólio'],['/#contact','→ Contato'],['/privacidade/','→ Política de Privacidade']],
   },
   es: {
     nav: [['/es/#services','Servicios'],['/es/#about','Sobre Nosotros'],['/es/#portfolio','Portafolio'],['/es/#systems','Sistemas'],['/es/#process','Proceso'],['/es/#contact','Contacto']],
@@ -386,6 +386,6 @@ export const UI = {
     footerDesc: 'Transformando negocios por medio de estrategia, creatividad y ejecución técnica con foco en resultados.',
     footerLocation: 'Goiânia, Brasil · Atendemos toda América Latina',
     rights: '© 2026 ApexVilla. Todos los derechos reservados.',
-    footerLinks: [['/es/creacion-de-sitios-web/','→ Creación de Sitios Web'],['/es/desarrollo-de-aplicaciones/','→ Desarrollo de Aplicaciones'],['/es/sistemas-a-medida/','→ Sistemas a Medida'],['/es/sistema-para-funerarias/','→ Sistema para Funerarias'],['/es/sistema-para-clinicas-esteticas/','→ Sistema para Clínicas Estéticas'],['/es/sistema-financiero/','→ Sistema Financiero'],['/es/#services','→ Servicios'],['/es/#portfolio','→ Portafolio'],['/es/#contact','→ Contacto']],
+    footerLinks: [['/es/creacion-de-sitios-web/','→ Creación de Sitios Web'],['/es/desarrollo-de-aplicaciones/','→ Desarrollo de Aplicaciones'],['/es/sistemas-a-medida/','→ Sistemas a Medida'],['/es/sistema-para-funerarias/','→ Sistema para Funerarias'],['/es/sistema-para-clinicas-esteticas/','→ Sistema para Clínicas Estéticas'],['/es/sistema-financiero/','→ Sistema Financiero'],['/es/#services','→ Servicios'],['/es/#portfolio','→ Portafolio'],['/es/#contact','→ Contacto'],['/es/privacidad/','→ Política de Privacidad']],
   },
 };

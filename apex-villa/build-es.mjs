@@ -17,7 +17,8 @@ import { PAIRS as LANDING_PAIRS } from './landings.content.mjs';
 import { SYS_PAIRS } from './sistemas.content.mjs';
 
 // Landings + páginas de sistema: todo href pt vira o par es na home em espanhol.
-const PAIRS = [...LANDING_PAIRS.filter((p) => !SYS_PAIRS.some((s) => s.pt === p.pt)), ...SYS_PAIRS];
+const PAIRS = [...LANDING_PAIRS.filter((p) => !SYS_PAIRS.some((s) => s.pt === p.pt)), ...SYS_PAIRS,
+  { pt: 'privacidade', es: 'es/privacidad' }];
 
 const ROOT = dirname(fileURLToPath(import.meta.url));
 const SRC = join(ROOT, 'dist', 'index.html');
