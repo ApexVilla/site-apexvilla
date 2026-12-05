@@ -279,6 +279,7 @@ const translations = {
   "→ Sistema para Funerária": "→ Sistema para Funerarias",
   "→ Sistema para Clínica de Estética": "→ Sistema para Clínicas Estéticas",
   "→ Sistema Financeiro": "→ Sistema Financiero",
+  "→ Política de Privacidade": "→ Política de Privacidad",
   "Conhecer o sistema financeiro →": "Conocer el sistema financiero →",
   "Conhecer o sistema para clínicas de estética →": "Conocer el sistema para clínicas estéticas →",
   "Conhecer o sistema para funerárias →": "Conocer el sistema para funerarias →",
