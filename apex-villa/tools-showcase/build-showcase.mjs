@@ -18,6 +18,7 @@ const SITES = [
   ['despacho',   'Despacho de Abogados AP','despachodeabogadosap.com',    'https://www.despachodeabogadosap.com/','Advocacia e defesa jurídica',          'latam'],
   ['futuristas', 'Futuristas de la Radio', 'futuristasdelaradio.com',     'https://futuristasdelaradio.com/',     'Academia de locução',                  'latam'],
   ['wladimir',   'Wladimir Cova 360',      'wladimirsoluciones360.com',   'https://wladimirsoluciones360.com/',   'Suprimento industrial integral',       'latam'],
+  ['hithot',     'Hit Hot Online',         'hithotonline.com',            'https://hithotonline.com/',            'Rádio online · Ciudad Guayana',        'latam'],
 ];
 
 /* Sistemas proprietários — atrás de login, por isso card sem print */

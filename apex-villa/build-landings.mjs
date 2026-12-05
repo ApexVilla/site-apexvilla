@@ -409,6 +409,10 @@ ${t.footerLinks.map(([h, l]) => `            <li><a href="${h}">${l}</a></li>`).
 `;
 }
 
+// Só gera as landings quando executado direto; build-sistemas.mjs importa as peças abaixo.
+export { BASE, esc, jsonld, criticalCss, fontPreloads, cssBundle, nav, footer };
+
+if (process.argv[1] === fileURLToPath(import.meta.url)) {
 let n = 0;
 for (const page of Object.values(PAGES)) {
   const html = head(page) + '\n<body>\n' + nav(page) + body(page) + footer(page);
@@ -419,3 +423,4 @@ for (const page of Object.values(PAGES)) {
   n++;
 }
 console.log(`\n✓ ${n} landing pages geradas`);
+}

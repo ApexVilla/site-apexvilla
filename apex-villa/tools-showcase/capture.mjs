@@ -21,6 +21,7 @@ const SITES = [
   ['wladimir',     'https://wladimirsoluciones360.com/'],
   ['beritolam',    'https://promesaeterna.com.br/'],
   ['despacho',     'https://www.despachodeabogadosap.com/'],
+  ['hithot',       'https://hithotonline.com/'],
 ];
 
 const VW = 1440, VH = 900;
